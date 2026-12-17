@@ -55,7 +55,9 @@
   },
 
   "file_scan_exclusions": [
-    "**/.devbox"
+    "**/.devbox",
+    "**/.ruff_cache",
+    "**/.venv"
   ],
 
   "title_bar": {
